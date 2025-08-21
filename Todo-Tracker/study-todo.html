@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Study To-Do List</title>
+  <link rel="stylesheet" href="study-todo.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📚 Study To-Do List</h1>
+
+    <!-- Subject Selector -->
+    <label for="subject">Choose Subject:</label>
+    <select id="subject">
+      <option value="ruby">Ruby</option>
+      <option value="xml">XML</option>
+      <option value="react">React</option>
+    </select>
+
+   <!-- Set Exam Reminder -->
+<div class="set-reminder">
+  <input type="date" id="examDateInput">
+  <button id="setReminderBtn">Set Reminder</button>
+</div>
+
+<!-- Dynamic Reminder Message -->
+<div id="reminderMessage" class="exam-reminder" style="display:none;"></div>
+
+
+    <!-- To-Do List -->
+    <ul id="todoList"></ul>
+
+    <!-- Add new task -->
+    <div class="add-task">
+      <input type="text" id="newTask" placeholder="Enter new task...">
+      <button id="addTaskBtn">➕ Add</button>
+    </div>
+
+    <!-- Progress Tracker -->
+    <div id="progressContainer">
+      <progress id="progressBar" value="0" max="100"></progress>
+      <p id="progressText">0 / 0 tasks completed</p>
+    </div>
+  </div>
+
+  <script src="study-todo.js"></script>
+</body>
+</html>
